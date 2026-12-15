@@ -1,9 +1,23 @@
-Data Science & Generative AI Submissions
+# Data Science & Generative AI: Emilio Guisset
 
-This repository contains all assignment notebooks, data analysis, and code developed for the Data Science & Generative AI module at the University of Warwick.
+Portfolio for IB2AD0 *Data Science & Generative AI* (Warwick Business School, 2026–27). Module notebooks by Dr M. Mortenson; my own additions are in the cells marked **"Follow-up"** and **"My notes"**. Some notebooks were executed with help from an AI assistant, as declared in my assignment.
 
-Table of Contents
-* [Assignment 1: Data and Feature Engineering](./2_01_data_and_feature_engineering_in_pandas.ipynb)
+**Theme of my extensions:** machine learning for credit decisions and financial inclusion, where the choice of metric, threshold and data decides who gets a loan.
 
-License
-This work is released under the MIT License.
+| Notebook | Topic | My key finding |
+|---|---|---|
+| 2_01, 2_02 | Pandas, feature engineering, joins | The join type (inner/outer/left/right) decides which customers survive into the dataset |
+| 2_05 | Exploratory data analysis | *(add after running)* |
+| 3_0X | Statistical EDA | IQR outliers and missingness checks before modelling |
+| 4_01 Linear Regression | Statistics vs ML | Test R² = 0.76; the Boston dataset contains a racially derived variable, an ESG red flag |
+| 4_02 Logistic Regression | Explainable baseline | 0.96 accuracy with a model a regulator can read |
+| 4_01 Decision Trees | Trees and tuning | Tuning lowered accuracy (0.96 → 0.93): "optimised" is not automatically better |
+| **5_01 RF & GBDT (credit)** | Ensembles and cost-sensitive credit scoring | Tuning on the wrong metric cut RF macro F1 from 0.67 to 0.45. A cost-based threshold (bad loan = 5× cost) raised bad-loan recall from 0.47 to 0.75 and cut total cost by 23%, but approvals fell from 77% to 46%. Younger applicants (below median age) were approved less (37% vs 54%) |
+| 6_02 DNN 101 | Neural network regression | Original MSE 23,308 was worse than predicting the mean (5,362); scaling the target brought it to ~2,700–2,800 |
+| 6_03 ML in practice | Over/underfitting, class imbalance | 99% accuracy with 2% minority recall: why accuracy misleads in default prediction |
+| 8_01 Transformers | BERT backbone vs fine-tuning | *(add after running: two bugs fixed in the class version and the true test accuracy)* |
+| 5_02 Hackathon | End-to-end student-pass model | *(add after running)* |
+| Class test (gym retention) | GenAI-assisted build | *(add after uploading)* |
+
+## License
+MIT License (see [LICENSE](./LICENSE)).
